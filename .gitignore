@@ -1,0 +1,25 @@
+# environments
+.venv/
+venv/
+env/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+
+# data and anything derived from it
+data/*
+!data/README.md
+cache/
+features/
+*.npy
+*.npz
+
+# model files
+*.pt
+*.pth
+checkpoints/
+
+# editor / OS
+.vscode/
+.idea/
+.DS_Store

@@ -1,0 +1,18 @@
+# Everything except PyTorch. Install PyTorch first, using the selector at
+# https://pytorch.org/get-started/locally/  (pick CPU or your CUDA version),
+# then run:  pip install -r requirements.txt
+#
+# Lower bounds only. If something breaks, tell us your versions
+# (Week_0/check_environment.py prints them).
+
+numpy>=1.26
+scipy>=1.11
+pandas>=2.1
+matplotlib>=3.8
+seaborn>=0.13
+scikit-learn>=1.4
+librosa>=0.10
+soundfile>=0.12
+jupyterlab>=4.0
+ipykernel>=6.25
+tqdm>=4.66
