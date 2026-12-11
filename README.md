@@ -2,7 +2,7 @@
 
 ### Machine learning for audio classification, from first principles to modern architectures
 
-Winter in Data Science (WiDS), IIT Bombay. Mentor: `Pinakin Sharma` · Contact: `25b1218@iitb.ac.in` · 
+Winter in Data Science (WiDS), IIT Bombay.
 ---
 
 Over the next six weeks you will teach a computer to recognise sounds: spoken keywords and everyday noises such as
@@ -24,7 +24,7 @@ will have a private repository of your own work, a results table you can defend,
 
 ## Who this is for
 
-First- and second-year students comfortable with first-year calculus and linear algebra (derivatives, the chain rule, matrices, vectors,
+Students comfortable with first-year calculus and linear algebra (derivatives, the chain rule, matrices, vectors,
 basic probability). Some programming helps; Week 0 fills the gaps. You do not need prior machine learning, signal processing or Linux.
 
 ## The plan
